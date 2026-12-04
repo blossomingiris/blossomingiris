@@ -19,7 +19,7 @@ Git · Docker · Figma · Adobe XD
 
 - Building **[Phyzio](https://github.com/blossomingiris/Phyzio)** — a Full Stack application for physiotherapy clinics
 - Backend architecture, API design, and data modeling
-- Expanding Full Stack skills with Node Drizzle ORM
+- Expanding Full Stack skills
 - Exploring AI-assisted development workflows
 
 ### Links
